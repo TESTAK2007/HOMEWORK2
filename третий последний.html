@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задание</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .images {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 40px;
+        }
+
+        .images img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+        }
+
+        .wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 300px;
+            border: 2px solid black;
+            padding: 20px;
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            background: lightblue;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .images {
+                flex-wrap: wrap;
+            }
+
+            .wrapper {
+                flex-direction: column;
+                gap: 20px;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Задание</h1>
+
+<div class="images">
+    <img src="ежик.jpg">
+    <img src="python.png">
+    <img src="i.webp">
+    <img src="sql.webp">
+    <img src="TKINTER.webp">
+</div>
+
+<div class="wrapper">
+    <div class="box">Слева</div>
+    <div class="box">Центр</div>
+    <div class="box">Справа</div>
+</div>
+
+</body>
+</html>
